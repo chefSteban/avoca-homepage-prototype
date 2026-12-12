@@ -149,24 +149,24 @@
       },
       "faq": [
         {
-          "q": "Will customers know they are interacting with AI?",
-          "a": "That decision is entirely yours. Many HVAC businesses choose a natural sounding voice and conversational tone that aligns with their brand. Because the AI answers calls within seconds, replies quickly to text messages, schedules service appointments during the conversation, and maintains consistent messaging, most customers simply notice fast and reliable support. The experience feels professional and efficient rather than scripted or mechanical."
+          "q": "Will customers know they're talking to AI?",
+          "a": "You decide. The agent can say it's a digital assistant right after it introduces itself, toward the end of the call, or only when asked. At Milestone, only 2 to 3 callers out of thousands a week mention the AI voice."
         },
         {
-          "q": "Can the AI integrate with my scheduling software or CRM platforms?",
-          "a": "Yes. Avoca AI integrates with widely used HVAC CRMs, scheduling systems, and internal workflows. It books appointments in real time, updates customer records automatically, and keeps messaging consistent across calls, texts, and chat. This reduces repetitive administrative tasks for your team while supporting a seamless customer service process."
+          "q": "Does it work with my CRM?",
+          "a": "Yes. It books into ServiceTitan, Housecall Pro, Jobber, FieldRoutes, PestPac and more, using your real availability and job types."
         },
         {
-          "q": "How does your AI handle urgent service requests or emergencies?",
-          "a": "Avoca AI identifies critical keywords, phrases, and customer intent instantly. When a call or message indicates an urgent heating or cooling issue, such as a system breakdown during extreme weather, the AI immediately prioritizes the request and routes it to the correct HVAC technician or service manager. Messages are flagged for faster action, and urgent texts and calls receive instant replies. With round-the-clock availability, no urgent HVAC concern sits in a queue or goes unnoticed, providing customers with peace of mind and quick solutions during high stress situations."
+          "q": "How does it handle emergencies?",
+          "a": "It follows your emergency rules. It books the job, quotes your after-hours fee if you charge one, and transfers the call or alerts your on-call team when you want a person on it."
         },
         {
-          "q": "Can your AI manage multiple service inquiries simultaneously with AI-powered efficiency?",
-          "a": "Yes. The system is capable of handling many incoming calls, text messages, and online chat conversations at the same time. Each call is answered promptly, within two rings, and text messages receive immediate responses. Conversations feel natural and fluid, even when the volume of inquiries spikes due to seasonal demand or emergency situations. This capability ensures that the human HVAC team can focus on hands-on repairs and technical work while the AI handles scheduling, information gathering, and customer communication efficiently."
+          "q": "Can it handle a lot of calls at once?",
+          "a": "Yes. Every call gets answered, however many come in. In a cold snap, Shipley Energy had 39 calls going at the same time."
         },
         {
-          "q": "How does Avoca AI protect sensitive customer information?",
-          "a": "Avoca AI follows strict security protocols, only collecting information essential to service requests or scheduling. Customer data such as addresses, account details, and service history is transmitted through secure pipelines. Escalations that require human involvement are handled safely and in compliance with privacy standards. Even while operating around the clock, supporting multiple languages, and delivering consistent messaging, Avoca AI ensures all HVAC customer information remains confidential and secure."
+          "q": "Is customer data secure?",
+          "a": "Avoca is SOC 2 Type 2 and supports single sign-on with Okta, Microsoft Entra or Google."
         }
       ],
       "faq_note": "FAQ copy pulled verbatim from avoca.ai/inbound (Dec 10).",
@@ -344,9 +344,9 @@
         ]
       },
       "gband": {
-        "badge": "Reserve with Google Partner",
+        "badge": "Reserve with Google",
         "title": "Book straight from Google",
-        "text": "Customers tap Book on your Local Services ad and pick a time your team can take.",
+        "text": "Customers tap Book on Google and pick an open time.",
         "link": {
           "label": "How it works with Google LSA",
           "href": "google-lsa.html"
@@ -452,7 +452,7 @@
               "My AC is blowing warm air.",
               "Please choose: Sales, Service or Billing.",
               false,
-              "Usually a bad capacitor. A quick repair."
+              "We can send a tech to take a look."
             ],
             [
               "What will that cost?",
@@ -499,8 +499,8 @@
       "hero": {
         "eyebrow": "Speed to Lead",
         "title": [
-          "Book every lead",
-          "within 30 seconds."
+          "Text every new lead",
+          "within a minute."
         ],
         "sub": "AI reaches every new lead in seconds and books the job.",
         "cta": {
@@ -633,7 +633,7 @@
         "demo": "google-lsa",
         "items": [
           {
-            "title": "Answer every message in seconds",
+            "title": "Reply to every LSA message in under a minute",
             "text": "Avoca replies inside Google's LSA messaging, day or night, and books the job in the thread.",
             "dur": 7
           },
@@ -650,7 +650,7 @@
         ]
       },
       "gband": {
-        "badge": "Reserve with Google Partner",
+        "badge": "Reserve with Google",
         "title": "Book straight from Google",
         "text": "Google approved Avoca as a Booking Partner, so customers can book from your ad without calling.",
         "link": {
@@ -874,7 +874,7 @@
           },
           {
             "title": "Know who needs coaching this week",
-            "text": "Booking rate and score for every CSR. Anyone under 60% on both gets flagged.",
+            "text": "Booking rate and score for every CSR. Set your own red, yellow and green lines.",
             "dur": 7
           }
         ]
@@ -1007,9 +1007,9 @@
     "sila-simple-scheduler": {
       "case": "sila-services",
       "name": "Sila Services",
-      "headline": "Same websites, 3x the bookings",
-      "stat": "11% → 32%",
-      "stat_label": "of visitors booked a job after Sila swapped its old web scheduler for ours on 35+ brands"
+      "headline": "Same websites, 4x the booking rate",
+      "stat": "4x",
+      "stat_label": "booking rate at half the cost of its old web scheduler, rolled out on 35+ brands"
     },
     "sila-services": {
       "name": "Sila Services",
@@ -1050,7 +1050,7 @@
       "by": "Garrett Incze",
       "role": "President, GBI Pools",
       "quote": "It was just walking into the office on Monday morning and seeing all the jobs booked on the board with all the information needed.",
-      "headline": "$100K booked in one weekend"
+      "headline": "$100K booked in one week"
     },
     "milestone-lsa": {
       "case": "milestone-electric-scaling",
